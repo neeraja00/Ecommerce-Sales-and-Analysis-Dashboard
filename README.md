@@ -2,6 +2,9 @@
 
 An interactive Microsoft Excel dashboard built to analyze multi-year e-commerce order, sales, profit, and regional fulfillment performance (2011–2014) across **9,994 orders** and **37,873 units**.
 
+## Dashboard Preview
+![Ecommerce Sales and Analysis Dashboard](dashboard_screenshot.png)
+
 ## Key Metrics Tracked
 - **Total Sales:** $2,297,200.86 (`+20.62%` YoY in 2014 vs. 2013)
 - **Total Profit:** $286,397.02 (`+14.41%` YoY)
